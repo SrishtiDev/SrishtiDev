@@ -2,29 +2,40 @@
 
 ### Hi, I'm Srishti 👋
 
-**Full-Stack Developer**
+**Full-Stack Developer · AI / Backend**
 
-I build full-stack web systems with a focus on clean architecture and real-world performance. My recent work spans LLM inference pipelines, agentic AI systems, and contributions to production codebases.
+I build full-stack and backend systems around LLMs: agent workflows, retrieval pipelines and the infrastructure that keeps them running. I also contribute to open-source codebases.
 
-Currently deepening expertise in **LangChain · LangGraph · RAG .**
+Currently deepening expertise in **LangChain · LangGraph · RAG.**
 
 ---
 
 **What I'm focused on right now:**
-- 🔨 Building AI-powered full-stack applications
-- 🌐 Contributing to open source — AWS/OpenSearch, Vercel, Mastra
-- 📌 Learning agentic AI patterns with LangChain & LangGraph
-- ⚡ Exploring backend performance & inference optimization
+- 🔨 Building agentic and RAG-based applications
+- 🛡️ Detecting and reducing hallucinations in RAG answers
+- 🌐 Contributing to open source (AWS/OpenSearch, Vercel, Mastra)
+- ⚡ Exploring backend performance and inference optimization
 
 ---
 
 ### 🚀 Projects
 
-**[HireOrbit](https://github.com/SrishtiDev/HireOrbit)** — AI Resume Scorer & Optimizer
-> Dual-model pipeline: **NVIDIA NIM** for JD parsing → **Groq (llama-3.3-70b)** for ATS scoring + LaTeX generation. Latency dropped from ~30s → ~1.5s via endpoint decoupling and SSE streaming. Fully containerized with Docker.
+**[RepoMind](https://github.com/SrishtiDev/RepoMind)**: Ask questions about any GitHub repository, with source citations
+> GraphRAG system with a **LangGraph** agent, **Qdrant** retrieval and **tree-sitter** AST parsing. BullMQ + Redis ingestion, an MCP server and a React Flow code map.
 
-**[DEA](https://github.com/SrishtiDev/IDEA)** — Two-Model Data Extraction Agent
-> Sequential **GLM-4.7 → MiniMax M2.7** pipeline with strict JSON schema enforcement. Cheerio-based scraping layer. Built on Next.js 15.
+**RAGuard**: RAG Hallucination Detection & Mitigation (final-year project)
+> A faithfulness-aware layer on top of RepoMind, benchmarked against **RAGTruth / HaluBench**.
+
+**[CremaCRM](https://github.com/SrishtiDev/CremaCRM)**: AI-native campaign co-pilot for consumer brands
+> Describe a campaign in plain language and the agent handles segmentation, copywriting, reach estimation and launch. Built with **NestJS · LangGraph · PostgreSQL · BullMQ**.
+
+---
+
+### 🌍 Open Source
+
+- **opensearch-java**: merged [PR #1998](https://github.com/opensearch-project/opensearch-java/pull/1998)
+- **Mastra**: PR #17544
+- **traceroot-ai**: PR #1188, fullscreen toggle in the session detail panel
 
 ---
 
@@ -46,8 +57,10 @@ Currently deepening expertise in **LangChain · LangGraph · RAG .**
 **Backend**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-B91C1C?style=flat-square)
 ![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socket.io&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
@@ -55,6 +68,8 @@ Currently deepening expertise in **LangChain · LangGraph · RAG .**
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white)
 
