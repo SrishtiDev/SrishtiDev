@@ -34,8 +34,7 @@ Currently deepening expertise in **LangChain · LangGraph · RAG.**
 ### 🌍 Open Source
 
 - **opensearch-java**: merged [PR #1998](https://github.com/opensearch-project/opensearch-java/pull/1998)
-- **Mastra**: PR #17544
-- **traceroot-ai**: PR #1188, fullscreen toggle in the session detail panel
+- **Mastra**: PR #631 (https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/631) , [PR #637] (https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/637) , [PR #659] (https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/659)
 
 ---
 
